@@ -6,3 +6,8 @@ coverage/
 *.log
 !.env.example
 .gitignore
+
+# environment files
+.env
+.env.*
+!.env.example
